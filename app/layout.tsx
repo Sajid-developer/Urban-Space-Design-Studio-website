@@ -18,14 +18,14 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: 'JStudio Interior | Interior Design & Home Renovation Studio in Pathankot',
-  description: 'JStudio Interior is Pathankot\'s leading interior design and renovation studio led by Mrs. Jyoti. Transforming flat interiors, luxury homes, and commercial spaces into stunning realities.',
-  keywords: 'Interior Design Pathankot, Home Renovation Pathankot, Flat Interiors Pathankot, Mrs Jyoti JStudio Interior, JStudio Interior Pathankot, Luxury Interiors Pathankot, Sunder Nagar Pathankot',
+  title: 'Urban Space | Interior Design & Home Renovation Studio in Pathankot',
+  description: 'Urban Space is Pathankot\'s leading interior design and renovation studio. Transforming flat interiors, luxury homes, and commercial spaces into stunning realities.',
+  keywords: 'Interior Design Pathankot, Home Renovation Pathankot, Flat Interiors Pathankot, Urban Space, Urban Space Pathankot, Luxury Interiors Pathankot, Sunder Nagar Pathankot',
   openGraph: {
-    title: 'JStudio Interior | Interior Design & Home Renovation in Pathankot',
-    description: 'Pathankot\'s premier design studio led by Mrs. Jyoti. Home renovation, flat interiors, and bespoke spatial curation with 5-star Google review excellence.',
-    url: 'https://jstudiointerior.in',
-    siteName: 'JStudio Interior',
+    title: ' Urban Space | Interior Design & Home Renovation in Pathankot',
+    description: 'Pathankot\'s premier design studio. Home renovation, flat interiors, and bespoke spatial curation with 5-star Google review excellence.',
+    url: 'https://UrbanSpace.in',
+    siteName: 'Urban Space',
     locale: 'en_IN',
     type: 'website',
   },
