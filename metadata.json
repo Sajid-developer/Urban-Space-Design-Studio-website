@@ -1,0 +1,6 @@
+{
+  "name": "Urban Space",
+  "description": "Urban Space is Pathankot's premier luxury interior design, home renovation, and architectural studio. Transforming flats, homes, and commercial spaces into stunning realities.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
